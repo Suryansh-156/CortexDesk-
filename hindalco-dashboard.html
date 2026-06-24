@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hindalco Renukoot IT Operations Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="hindalco-dashboard.css">
+</head>
+<body>
+<aside class="sidebar">
+<div class="logo">
+<i class="fa-solid fa-industry" aria-hidden="true"></i>
+<span>Hindalco IT</span>
+</div>
+<nav aria-label="Dashboard navigation">
+<ul>
+<li class="active" data-section="dashboard"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></li>
+<li data-section="tickets"><i class="fa-solid fa-ticket"></i><span>Tickets</span></li>
+<li data-section="assets"><i class="fa-solid fa-laptop"></i><span>Assets</span></li>
+<li data-section="employees"><i class="fa-solid fa-users"></i><span>Employees</span></li>
+<li data-section="analytics"><i class="fa-solid fa-chart-simple"></i><span>Analytics</span></li>
+<li data-section="ai"><i class="fa-solid fa-robot"></i><span>Cortex AI</span></li>
+</ul>
+</nav>
+</aside>
+
+<main class="main">
+<header>
+<div>
+<h1>Hindalco Renukoot Digital Operations Center</h1>
+<p id="welcomeUser"></p>
+</div>
+<button class="logout" type="button" onclick="logout()">Logout</button>
+</header>
+
+<section id="dashboardSection" class="section active-section">
+<div class="hero">
+<div class="quick-actions">
+<button id="raiseTicketBtn" type="button"><i class="fa-solid fa-plus"></i> Raise Ticket</button>
+<button id="addAssetBtn" type="button"><i class="fa-solid fa-laptop"></i> Add Asset</button>
+<button id="generateReportBtn" type="button"><i class="fa-solid fa-file-lines"></i> Generate Report</button>
+<button id="aiAnalysisBtn" type="button"><i class="fa-solid fa-robot"></i> AI Analysis</button>
+</div>
+<h2>Renukoot IT Operations Dashboard</h2>
+<p>Monitor assets, tickets, systems, cybersecurity incidents and operational KPIs.</p>
+</div>
+
+<div class="cards">
+<div class="card"><h3>Total Assets</h3><h1>2418</h1></div>
+<div class="card"><h3>Assets In Use</h3><h1>1986</h1></div>
+<div class="card"><h3>Maintenance</h3><h1>124</h1></div>
+<div class="card"><h3>Available Assets</h3><h1>308</h1></div>
+<div class="card"><h3>Total Tickets</h3><h1>284</h1></div>
+<div class="card"><h3>Resolved Tickets</h3><h1>216</h1></div>
+<div class="card"><h3>Systems Online</h3><h1>1423</h1></div>
+<div class="card"><h3>Systems Offline</h3><h1>89</h1></div>
+</div>
+
+<div class="grid">
+<section class="panel">
+<h2>Open Tickets</h2>
+<div id="openTicketsList">
+<div class="ticket"><div><strong>VPN Gateway Failure</strong><p>P1 priority</p></div><button class="fix-btn" type="button">Fix Issue</button></div>
+<div class="ticket"><div><strong>Printer Queue Error</strong><p>P2 priority</p></div><button class="fix-btn" type="button">Fix Issue</button></div>
+<div class="ticket"><div><strong>Laptop Provisioning Delay</strong><p>P3 priority</p></div><button class="fix-btn" type="button">Fix Issue</button></div>
+</div>
+</section>
+
+<section class="panel">
+<h2>Stock Overview</h2>
+<div class="stock"><span>HINDALCO</span><span class="profit">&uarr; +1.82%</span></div>
+<div class="stock"><span>ULTRACEMCO</span><span class="loss">&darr; -0.64%</span></div>
+<div class="stock"><span>ADANIENT</span><span class="profit">&uarr; +0.94%</span></div>
+</section>
+</div>
+
+<section class="panel">
+<h2>Asset Overview</h2>
+<table>
+<thead><tr><th>Asset</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="dashboardAssetsBody">
+<tr><td>Dell Latitude Laptop</td><td class="green">Active</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>HP Printer</td><td class="orange">Maintenance</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Cisco Router</td><td class="green">Online</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Engineering Workstation</td><td class="green">In Use</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+</tbody>
+</table>
+</section>
+</section>
+
+<section id="ticketsSection" class="section">
+<div class="panel">
+<h2>Tickets</h2>
+<form class="action-form" id="ticketForm">
+<input id="ticketTitle" type="text" placeholder="Ticket title" required>
+<select id="ticketPriority" required>
+<option value="P1">P1 priority</option>
+<option value="P2" selected>P2 priority</option>
+<option value="P3">P3 priority</option>
+</select>
+<button type="submit"><i class="fa-solid fa-plus"></i> Add Ticket</button>
+</form>
+<table>
+<thead><tr><th>Ticket</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="ticketsTableBody">
+<tr><td>VPN Gateway Failure</td><td>P1</td><td class="orange">Open</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Printer Queue Error</td><td>P2</td><td class="orange">Open</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Laptop Provisioning Delay</td><td>P3</td><td class="orange">Open</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="assetsSection" class="section">
+<div class="panel">
+<h2>Assets</h2>
+<form class="action-form" id="assetForm">
+<input id="assetName" type="text" placeholder="Asset name" required>
+<select id="assetStatus" required>
+<option value="Active" selected>Active</option>
+<option value="Maintenance">Maintenance</option>
+<option value="Online">Online</option>
+<option value="In Use">In Use</option>
+</select>
+<button type="submit"><i class="fa-solid fa-plus"></i> Add Asset</button>
+</form>
+<table>
+<thead><tr><th>Asset</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="assetsTableBody">
+<tr><td>Dell Latitude Laptop</td><td class="green">Active</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>HP Printer</td><td class="orange">Maintenance</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Cisco Router</td><td class="green">Online</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+<tr><td>Engineering Workstation</td><td class="green">In Use</td><td><button class="delete-btn" type="button">Delete</button></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="employeesSection" class="section">
+<div class="panel">
+<h2>Employee Directory</h2>
+<table>
+<thead><tr><th>Name</th><th>Department</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Suryansh Tripathi</td><td>IT Intern</td><td class="green">Online</td></tr>
+<tr><td>Aman Singh</td><td>Service Desk</td><td class="green">Online</td></tr>
+<tr><td>Rahul Sharma</td><td>Network Admin</td><td class="orange">Busy</td></tr>
+<tr><td>Priya Verma</td><td>Cyber Security</td><td class="green">Online</td></tr>
+<tr><td>Vikas Mishra</td><td>Infrastructure</td><td class="green">Online</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="analyticsSection" class="section">
+<div class="panel">
+<h2>Analytics</h2>
+<p class="muted">Resolution rate is 76% with P1 incidents trending down this week.</p>
+<div id="reportOutput" class="report-output"></div>
+</div>
+</section>
+
+<section id="aiSection" class="section">
+<div class="panel"><h2>Cortex AI</h2><p class="muted">Use the chat button to ask for ticket, asset and network support.</p></div>
+</section>
+</main>
+
+<button id="chatButton" type="button" aria-label="Open Cortex AI chat"><i class="fa-solid fa-robot"></i></button>
+
+<aside id="chatPopup" aria-label="Cortex AI chat">
+<div class="chatHeader">
+<span>Cortex AI</span>
+<button id="closeChat" type="button" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
+</div>
+<div class="chatBody" id="chatBody">
+<div class="bot">Hello! I can help with tickets, assets and IT support.</div>
+</div>
+<form class="chatInput" id="chatForm">
+<input type="text" id="messageInput" placeholder="Ask Cortex AI..." autocomplete="off">
+<button id="sendBtn" type="submit">Send</button>
+</form>
+</aside>
+
+<script src="hindalco-dashboard.js"></script>
+</body>
+</html>

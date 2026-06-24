@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CortexDesk AI is an intelligent IT helpdesk and asset management platform for enterprise support automation, ticketing, and asset visibility.">
+    <meta name="keywords" content="AI helpdesk, ITSM, asset management, ticket management, SaaS, CortexDesk AI">
+    <meta name="author" content="CortexDesk AI">
+    <title>CortexDesk AI | Intelligent IT Helpdesk & Asset Management Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="loader-mark">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="site-shell">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <div class="particle-field" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <header class="site-header" id="home">
+            <nav class="navbar" aria-label="Primary navigation">
+                <a class="brand" href="#home" aria-label="CortexDesk AI home">
+                    <span class="brand-icon"><i class="fa-solid fa-brain"></i></span>
+                    <span>CortexDesk AI</span>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#solutions">Solutions</a>
+                    <a href="#dashboard">Dashboard</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="btn btn-ghost login-trigger" type="button">Login</button>
+                    <button class="btn btn-primary login-trigger" type="button">Get Started</button>
+                </div>
+            </nav>
+
+            <section class="hero section-pad">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> AI-native IT service management</span>
+                    <h1>Revolutionize IT Operations with AI-Powered Support & Asset Intelligence</h1>
+                    <p>CortexDesk AI helps organizations automate IT support, streamline ticket management, and gain complete visibility over their technology assets using intelligent AI automation.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-large login-trigger" type="button">Start Free Trial</button>
+                        <a href="#dashboard" class="btn btn-glass btn-large"><i class="fa-solid fa-play"></i> Watch Demo</a>
+                    </div>
+                    <div class="hero-proof">
+                        <div>
+                            <strong>SOC 2 ready</strong>
+                            <span>Security-first architecture</span>
+                        </div>
+                        <div>
+                            <strong>8 min</strong>
+                            <span>Median AI triage time</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="dashboard-mockup">
+                        <div class="mockup-topbar">
+                            <span></span><span></span><span></span>
+                            <p>Command Center</p>
+                        </div>
+                        <div class="mockup-grid">
+                            <article class="mock-card ticket-card">
+                                <div class="card-title">
+                                    <span>Active Tickets</span>
+                                    <i class="fa-solid fa-ticket"></i>
+                                </div>
+                                <strong>284</strong>
+                                <div class="mini-bars">
+                                    <span style="height: 42%"></span>
+                                    <span style="height: 76%"></span>
+                                    <span style="height: 58%"></span>
+                                    <span style="height: 88%"></span>
+                                    <span style="height: 64%"></span>
+                                </div>
+                            </article>
+                            <article class="mock-card asset-card">
+                                <div class="card-title">
+                                    <span>Asset Inventory</span>
+                                    <i class="fa-solid fa-laptop-code"></i>
+                                </div>
+                                <strong>2,418</strong>
+                                <div class="ring">
+                                    <span>92%</span>
+                                </div>
+                            </article>
+                            <article class="mock-card ai-card">
+                                <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+                                <div>
+                                    <span>AI Assistant</span>
+                                    <p>Suggested fix: reset endpoint policy and redeploy VPN profile.</p>
+                                </div>
+                            </article>
+                            <article class="mock-card health-card">
+                                <div class="card-title">
+                                    <span>System Health</span>
+                                    <i class="fa-solid fa-wave-square"></i>
+                                </div>
+                                <div class="health-list">
+                                    <span><b></b> Identity</span>
+                                    <span><b></b> Network</span>
+                                    <span><b></b> Devices</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="chat-bubble">
+                        <i class="fa-solid fa-comments"></i>
+                        <span>AI triage is online</span>
+                    </div>
+                    <div class="shape shape-one"></div>
+                    <div class="shape shape-two"></div>
+                </div>
+            </section>
+        </header>
+
+        <main>
+            <section class="metrics section-pad reveal" aria-label="Trusted metrics">
+                <div class="metric-card">
+                    <strong><span class="counter" data-target="5000">0</span>+</strong>
+                    <span>Tickets Resolved</span>
+                </div>
+                <div class="metric-card">
+                    <strong><span class="counter" data-target="2000">0</span>+</strong>
+                    <span>Assets Managed</span>
+                </div>
+                <div class="metric-card">
+                    <strong><span class="counter" data-target="95">0</span>%</strong>
+                    <span>Customer Satisfaction</span>
+                </div>
+                <div class="metric-card">
+                    <strong>24/7</strong>
+                    <span>AI Assistance</span>
+                </div>
+            </section>
+
+            <section class="section-pad" id="features">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Platform features</span>
+                    <h2>Everything IT teams need to resolve faster and govern assets smarter.</h2>
+                    <p>Unify helpdesk automation, inventory intelligence, monitoring, and predictive analytics in one enterprise-grade platform.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card reveal">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>AI Operations</h3>
+                        <ul>
+                            <li>AI Helpdesk Assistant</li>
+                            <li>Smart Ticket Categorization</li>
+                            <li>Automated Issue Resolution</li>
+                            <li>Knowledge Base Suggestions</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card reveal">
+                        <i class="fa-solid fa-microchip"></i>
+                        <h3>Asset Intelligence</h3>
+                        <ul>
+                            <li>Asset Inventory Tracking</li>
+                            <li>Asset Lifecycle Management</li>
+                            <li>Warranty Monitoring</li>
+                            <li>Maintenance Scheduling</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card reveal">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h3>Productivity</h3>
+                        <ul>
+                            <li>Real-Time Monitoring</li>
+                            <li>Role-Based Access Control</li>
+                            <li>Automated Notifications</li>
+                            <li>Workflow Automation</li>
+                        </ul>
+                    </article>
+                    <article class="feature-card reveal">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <h3>Analytics</h3>
+                        <ul>
+                            <li>Resolution Analytics</li>
+                            <li>Asset Utilization Reports</li>
+                            <li>Performance Dashboards</li>
+                            <li>Predictive Insights</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="workflow section-pad" id="solutions">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">How CortexDesk AI works</span>
+                    <h2>A guided workflow from first report to verified resolution.</h2>
+                </div>
+                <div class="timeline reveal">
+                    <div class="timeline-step"><span>01</span><p>User Reports Issue</p></div>
+                    <div class="timeline-step"><span>02</span><p>AI Analyzes Request</p></div>
+                    <div class="timeline-step"><span>03</span><p>Smart Ticket Created</p></div>
+                    <div class="timeline-step"><span>04</span><p>Asset & User Information Linked</p></div>
+                    <div class="timeline-step"><span>05</span><p>Technician Assigned</p></div>
+                    <div class="timeline-step"><span>06</span><p>Issue Resolved & Logged</p></div>
+                </div>
+            </section>
+
+            <section class="section-pad dashboard-preview" id="dashboard">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Dashboard preview</span>
+                    <h2>Login to see your company's real-time dashboard.</h2>
+                    <p>This public preview shows the product shape. Live tickets, asset edits, resolution actions, and company metrics unlock after secure login.</p>
+                </div>
+                <div class="preview-grid">
+                    <article class="preview-card reveal">
+                        <div class="preview-header">
+                            <h3>Admin Dashboard</h3>
+                            <span>Live</span>
+                        </div>
+                        <div class="kpi-row">
+                            <b>87%</b><b>4.8h</b><b>32</b>
+                        </div>
+                        <p>KPIs, analytics, and team performance in one executive view.</p>
+                    </article>
+                    <article class="preview-card reveal">
+                        <div class="preview-header">
+                            <h3>Ticket Management</h3>
+                            <span>Priority</span>
+                        </div>
+                        <div class="ticket-list">
+                            <span>VPN outage <b>P1</b></span>
+                            <span>Laptop setup <b>P3</b></span>
+                            <span>Access review <b>P2</b></span>
+                        </div>
+                        <p>Open tickets, priority queues, and resolution tracking.</p>
+                    </article>
+                    <article class="preview-card reveal">
+                        <div class="preview-header">
+                            <h3>Asset Inventory</h3>
+                            <span>Synced</span>
+                        </div>
+                        <div class="device-map">
+                            <span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <p>Device tracking, asset allocation, and warranty status.</p>
+                    </article>
+                    <article class="preview-card reveal">
+                        <div class="preview-header">
+                            <h3>AI Assistant</h3>
+                            <span>Online</span>
+                        </div>
+                        <div class="assistant-thread">
+                            <span>Diagnose printer error 49.4C02</span>
+                            <span>Recommendation ready</span>
+                        </div>
+                        <p>Conversational support and automated recommendations.</p>
+                    </article>
+                </div>
+                <div class="locked-dashboard reveal">
+                    <i class="fa-solid fa-lock"></i>
+                    <div>
+                        <strong>Real-time company data is protected</strong>
+                        <span>Login to manage assets, resolve tickets, and view live operational health.</span>
+                    </div>
+                    <button class="btn btn-primary login-trigger" type="button">Login to Dashboard</button>
+                </div>
+            </section>
+
+            <section class="benefits section-pad" id="about">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Enterprise outcomes</span>
+                    <h2>Built for measurable improvement across IT service delivery.</h2>
+                </div>
+                <div class="benefit-grid">
+                    <article class="benefit-item reveal"><i class="fa-solid fa-gauge-high"></i><h3>Faster Resolution Time</h3></article>
+                    <article class="benefit-item reveal"><i class="fa-solid fa-coins"></i><h3>Reduced Operational Costs</h3></article>
+                    <article class="benefit-item reveal"><i class="fa-solid fa-layer-group"></i><h3>Centralized Asset Visibility</h3></article>
+                    <article class="benefit-item reveal"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Intelligent Automation</h3></article>
+                    <article class="benefit-item reveal"><i class="fa-solid fa-shield-halved"></i><h3>Enterprise-Level Security</h3></article>
+                    <article class="benefit-item reveal"><i class="fa-solid fa-cloud"></i><h3>Scalable Cloud Architecture</h3></article>
+                </div>
+            </section>
+
+            <section class="testimonials section-pad">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Customer voices</span>
+                    <h2>Trusted by teams modernizing IT operations.</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>"CortexDesk AI helped us reduce repetitive ticket work and gave leadership clean visibility into our asset estate."</p>
+                        <div class="person"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="IT Manager profile"><span><b>Maya Chen</b>IT Manager</span></div>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>"The AI assistant surfaces relevant fixes before escalation. Our technicians spend more time solving and less time searching."</p>
+                        <div class="person"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="System Administrator profile"><span><b>Daniel Brooks</b>System Administrator</span></div>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <p>"We finally connected support trends with device lifecycle data. That changed budgeting and service planning immediately."</p>
+                        <div class="person"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Operations Director profile"><span><b>Aisha Raman</b>Operations Director</span></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="faq section-pad">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">FAQ</span>
+                    <h2>Answers for IT leaders and platform teams.</h2>
+                </div>
+                <div class="faq-list reveal">
+                    <button class="faq-item"><span>What is CortexDesk AI?</span><i class="fa-solid fa-plus"></i><p>CortexDesk AI is an enterprise SaaS platform for AI-assisted IT support, ticket management, asset tracking, automation, and analytics.</p></button>
+                    <button class="faq-item"><span>How does the AI assistant work?</span><i class="fa-solid fa-plus"></i><p>It analyzes user requests, matches them with known fixes and asset context, then recommends actions or automates approved workflows.</p></button>
+                    <button class="faq-item"><span>Can assets be tracked in real time?</span><i class="fa-solid fa-plus"></i><p>Yes. CortexDesk AI supports live inventory views, allocation history, device status, warranty data, and lifecycle monitoring.</p></button>
+                    <button class="faq-item"><span>Is role-based access supported?</span><i class="fa-solid fa-plus"></i><p>Yes. Admins can configure granular access for technicians, managers, requesters, auditors, and executive stakeholders.</p></button>
+                    <button class="faq-item"><span>Does it integrate with existing systems?</span><i class="fa-solid fa-plus"></i><p>The platform is designed to connect with identity providers, endpoint tools, collaboration apps, and existing IT workflows.</p></button>
+                    <button class="faq-item"><span>Is the platform scalable?</span><i class="fa-solid fa-plus"></i><p>Yes. CortexDesk AI uses cloud-ready architecture built for multi-team, multi-location enterprise deployments.</p></button>
+                </div>
+            </section>
+
+            <section class="cta section-pad" id="contact">
+                <div class="cta-panel reveal">
+                    <span class="eyebrow">Start now</span>
+                    <h2>Ready to Transform Your IT Operations?</h2>
+                    <p>Join organizations using CortexDesk AI to automate support and manage assets intelligently.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-large login-trigger" type="button">Start Free Trial</button>
+                        <button class="btn btn-glass btn-large login-trigger" type="button">Schedule Demo</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="app-console section-pad" id="appConsole" hidden>
+                <div class="section-heading reveal visible">
+                    <span class="eyebrow">Authenticated workspace</span>
+                    <h2><span id="companyName">Company</span> real-time IT operations.</h2>
+                    <p>Welcome back, <span id="userName">operator</span>. Manage assets, review tickets, fix support issues, and chat with Cortex AI from this live workspace.</p>
+                </div>
+                <div class="console-grid">
+                    <article class="console-card">
+                        <span>Open Tickets</span>
+                        <strong id="openTickets">--</strong>
+                    </article>
+                    <article class="console-card">
+                        <span>Managed Assets</span>
+                        <strong id="managedAssets">--</strong>
+                    </article>
+                    <article class="console-card">
+                        <span>SLA Health</span>
+                        <strong id="slaHealth">--</strong>
+                    </article>
+                    <article class="console-card">
+                        <span>AI Recommendations</span>
+                        <strong id="aiRecommendations">--</strong>
+                    </article>
+                </div>
+
+                <div class="workspace-grid">
+                    <section class="workspace-panel">
+                        <div class="workspace-panel-header">
+                            <div>
+                                <span class="eyebrow">Ticket queue</span>
+                                <h3>Open tickets and resolution actions</h3>
+                            </div>
+                            <button class="btn btn-glass" id="refreshDashboardBtn" type="button">Refresh</button>
+                        </div>
+                        <div class="ticket-board" id="ticketBoard"></div>
+                    </section>
+
+                    <section class="workspace-panel">
+                        <div class="workspace-panel-header">
+                            <div>
+                                <span class="eyebrow">Asset management</span>
+                                <h3>Edit and update company assets</h3>
+                            </div>
+                        </div>
+                        <div class="asset-board" id="assetBoard"></div>
+                    </section>
+                </div>
+
+                <div class="workspace-panel realtime-panel">
+                    <div class="workspace-panel-header">
+                        <div>
+                            <span class="eyebrow">Live dashboard</span>
+                            <h3>Company health and service velocity</h3>
+                        </div>
+                        <span id="lastUpdated">Live data</span>
+                    </div>
+                    <div class="live-grid">
+                        <div>
+                            <span>Network Health</span>
+                            <strong id="networkHealth">--</strong>
+                            <div class="live-bar"><b id="networkBar"></b></div>
+                        </div>
+                        <div>
+                            <span>Endpoint Compliance</span>
+                            <strong id="endpointCompliance">--</strong>
+                            <div class="live-bar"><b id="endpointBar"></b></div>
+                        </div>
+                        <div>
+                            <span>Mean Resolution</span>
+                            <strong id="meanResolution">--</strong>
+                            <div class="live-bar"><b id="resolutionBar"></b></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="workspace-panel cortex-chat-panel">
+                    <div class="workspace-panel-header">
+                        <div>
+                            <span class="eyebrow">AI support</span>
+                            <h3>Cortex AI</h3>
+                        </div>
+                        <span class="status-pill">Online</span>
+                    </div>
+                    <div class="chat-window" id="chatWindow" aria-live="polite">
+                        <div class="chat-message bot">
+                            <strong>Cortex AI</strong>
+                            <p>I can help summarize Hindalco tickets, suggest fixes, and draft technician notes.</p>
+                        </div>
+                    </div>
+                    <form class="chat-form" id="chatForm">
+                        <label class="sr-only" for="chatInput">Message Cortex AI</label>
+                        <input id="chatInput" type="text" placeholder="Ask Cortex AI about tickets, assets, or fixes" autocomplete="off" required>
+                        <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send</button>
+                    </form>
+                </div>
+                <div class="console-actions">
+                    <span id="userRole">Signed in</span>
+                    <button class="btn btn-glass" id="logoutBtn" type="button">Logout</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" href="#home"><span class="brand-icon"><i class="fa-solid fa-brain"></i></span><span>CortexDesk AI</span></a>
+                    <p>Intelligent IT helpdesk and asset management for enterprise teams.</p>
+                    <div class="socials">
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div><h3>Product Features</h3><a href="#features">AI Helpdesk</a><a href="#features">Asset Inventory</a><a href="#dashboard">Dashboards</a></div>
+                <div><h3>Solutions</h3><a href="#solutions">IT Operations</a><a href="#solutions">Enterprise Support</a><a href="#solutions">Asset Governance</a></div>
+                <div><h3>Resources</h3><a href="#">Documentation</a><a href="#">Support Center</a><a href="#">API Reference</a></div>
+                <div><h3>Contact Information</h3><a href="mailto:sales@cortexdesk.ai">sales@cortexdesk.ai</a><a href="tel:+18005550198">+1 800 555 0198</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 CortexDesk AI. All Rights Reserved.</span>
+            </div>
+        </footer>
+    </div>
+
+    <div class="auth-modal" id="authModal" aria-hidden="true">
+        <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+            <button class="auth-close" id="authClose" type="button" aria-label="Close login">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow">Demo access</span>
+            <h2 id="authTitle">Login to CortexDesk AI</h2>
+            <p>Select your organization to enter the live operations workspace.</p>
+            <form class="auth-form" id="loginForm">
+
+    <label>
+        Organization
+        <select id="loginOrganization" required>
+            <option value="hindalco" selected>
+                Hindalco
+            </option>
+        </select>
+    </label>
+
+    <label>
+        Email
+        <input
+            type="email"
+            id="loginEmail"
+            placeholder="Enter Email"
+            autocomplete="email"
+            required>
+    </label>
+
+    <label>
+        Password
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Password"
+            required>
+    </label>
+
+    <button
+        class="btn btn-primary btn-large"
+        type="submit">
+        Login
+    </button>
+
+    <p
+        class="auth-message"
+        id="authMessage"
+        role="status">
+    </p>
+
+</form>
+
+<div class="demo-box">
+    <strong>Demo Accounts</strong>
+
+    <span>
+        Admin:
+        suryansh@cortexdesk.ai
+    </span>
+
+    <span>
+        Password:
+        Suryansh123
+    </span>
+
+    <br>
+
+    <span>
+        Employee:
+        aman@cortexdesk.ai
+    </span>
+
+    <span>
+        Password:
+        Aman123
+    </span>
+</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
